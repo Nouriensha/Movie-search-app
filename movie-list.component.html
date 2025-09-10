@@ -1,0 +1,23 @@
+<div class="movie-list">
+  <h2>Movie Results</h2>
+
+  <!-- Show error messages -->
+  <p *ngIf="errorMessage" class="error">{{ errorMessage }}</p>
+
+  <!-- Show movies -->
+  <div class="movie-grid">
+    <div 
+      class="movie-card" 
+      *ngFor="let movie of movies" 
+      (click)="goToDetail(movie.imdbID)"
+    >
+      <img 
+        [src]="movie.Poster !== 'N/A' ? movie.Poster : 'assets/no-poster.jpg'" 
+        [alt]="movie.Title" 
+      />
+      <h3>{{ movie.Title }}</h3>
+      <p>{{ movie.Year }}</p>
+    </div>
+  </div>
+  
+</div>

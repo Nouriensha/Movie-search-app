@@ -1,0 +1,13 @@
+<div class="search-container">
+  <h1>Movie Search</h1>
+
+  <div class="search-box">
+    <input 
+      type="text" 
+      [(ngModel)]="searchTerm" 
+      placeholder="Search movies..."
+      (keyup.enter)="onSearch()" 
+    />
+    <button (click)="onSearch()">Search</button>
+  </div>
+</div>
